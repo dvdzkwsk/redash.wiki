@@ -2,7 +2,13 @@ Welcome to the redash wiki!
 
 ## Redash vs. Ramda
 
+### Philosophy
+
+Ramda aims to be as true to functional languages, such as Haskell, as possible. 
+
 ### Code Style
+
+Redash, in contrast to Ramda, sacrifices some terseness and DRYness in the implementation of internal functions. For example, there are many functions offered by the Redash API that could be implemented by composing other pieces of the API (i.e. `reject` can be implemented with `filter` and `complement`). While the Redash approach is less elegant, it's often more performant due to lower overhead for iterations and fewer function calls.
 
 ### `equals`
 
