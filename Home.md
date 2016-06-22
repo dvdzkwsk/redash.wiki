@@ -4,7 +4,7 @@ Welcome to the redash wiki!
 
 ### Philosophy
 
-Ramda aims to be as true to functional languages, such as Haskell, as possible. 
+Ramda aims to be as true to functional languages, such as Haskell, as possible. They have also done extensive work to make it compatible with higher-minded libraries such as [ramda-fantasy](). This is _great_, and Ramda has done a fantastic job in this regard, but it is unnecessary for many of the popular JavaScript coding styles. Redash tries to take a middle ground by nudging JavaScript closer to a more pure functional language, but stopping at that. When entering the land of Functors, Applicatives, Monads, et al., I find it makes more sense to use a language built around those constructs rather than working with suboptimal implementations in a dynamic language.
 
 ### Code Style
 
